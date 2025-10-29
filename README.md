@@ -1,59 +1,96 @@
-# Finance
+# 💰 Expense Tracker Pro
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.3.7.
+A modern, feature-rich expense tracking application built with Angular.
 
-## Development server
+## ✨ Features
 
-To start a local development server, run:
+- 📊 Track income and expenses
+- 📈 Visual analytics and charts
+- 🎨 Beautiful, responsive UI
+- 💾 Local storage persistence
+- 📱 Mobile-friendly design
+- 🔍 Filter by type and month
+- 📉 Category breakdown
+- 📅 Monthly trends
 
+## 🚀 Getting Started
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm or yarn
+- Angular CLI
+
+### Installation
+
+1. Clone the repository
+```bash
+git clone https://github.com/chiragp2004/expense-tracker.git
+cd expense-tracker
+```
+
+2. Install dependencies
+```bash
+npm install
+```
+
+3. Run the development server
 ```bash
 ng serve
 ```
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+4. Open your browser and navigate to `http://localhost:4200`
 
-## Code scaffolding
+## 🛠️ Built With
 
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
+- **Angular** - Frontend framework
+- **TypeScript** - Programming language
+- **CSS3** - Styling with modern features
+- **LocalStorage** - Data persistence
 
-```bash
-ng generate component component-name
+## 📦 Project Structure
+```
+expense-tracker/
+├── src/
+│   ├── app/
+│   │   ├── app.ts          # Main component
+│   │   ├── app.html        # Template
+│   │   └── app.css         # Styles
+│   └── ...
+├── package.json
+└── README.md
 ```
 
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
+## 🎨 Features in Detail
 
-```bash
-ng generate --help
-```
+### Dashboard
+- Real-time statistics
+- Income vs Expense comparison
+- Net balance calculation
 
-## Building
+### Transactions
+- Add new transactions
+- Edit existing entries
+- Delete transactions
+- Filter by type and date
 
-To build the project run:
+### Analytics
+- Category-wise spending breakdown
+- Monthly trends
+- Visual progress bars
 
-```bash
-ng build
-```
+## 🤝 Contributing
 
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
+Contributions are welcome! Please feel free to submit a Pull Request.
 
-## Running unit tests
+## 📄 License
 
-To execute unit tests with the [Karma](https://karma-runner.github.io) test runner, use the following command:
+This project is licensed under the MIT License.
 
-```bash
-ng test
-```
+## 👤 Author
 
-## Running end-to-end tests
+Chirag- [@chiragp2004](https://github.com/chiragp2004)
 
-For end-to-end (e2e) testing, run:
+## 🙏 Acknowledgments
 
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+- Design inspiration from modern fintech apps
+- Icons from emoji library
